@@ -1,0 +1,20 @@
+# Local tool settings
+.claude/
+
+# Keil MDK build output (keep the flashable .hex)
+MDK-ARM/F407bujin/
+!MDK-ARM/F407bujin/
+!MDK-ARM/F407bujin/F407bujin.hex
+MDK-ARM/*.uvguix.*
+*.o
+*.crf
+*.d
+*.dep
+*.axf
+*.map
+*.lst
+*.htm
+*.build_log.htm
+*.lnp
+*.sct
+ExtDll.iex
